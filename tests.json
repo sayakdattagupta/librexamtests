@@ -1,20 +1,22 @@
 {
   "tests": [
     {
-      "name": "Sample Test",
+      "name": "LibrExam Sample Test",
       "filename": "test1.json",
       "author": "Sayak",
-      "duration": 3600,
+      "duration": 5400,
       "tags": [
+        "sample",
         "physics",
+        "chemistry",
         "mathematics",
-        "maths",
-        "jee"
+        "jee",
+        "jee-advanced"
       ],
-      "description": "A sample Physics, Maths test",
+      "description": "A JEE Advanced style mock across Physics, Chemistry and Mathematics, covering every LibrExam question type and marking mode, with full worked solutions.",
       "url": "https://raw.githubusercontent.com/librexam/testRepo/main/tests/test1.json",
       "repo": "librexam/testRepo",
-      "updated_at": "2025-07-07T05:03:54Z",
+      "updated_at": "2026-10-26T11:34:57Z",
       "stargazers_count": 2
     },
     {
