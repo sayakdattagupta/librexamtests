@@ -1,43 +1,17 @@
 {
-  "tests": [
-    {
-      "name": "LibrExam Sample Test",
-      "filename": "test1.json",
-      "author": "Sayak",
-      "duration": 5400,
-      "tags": [
-        "sample",
-        "physics",
-        "chemistry",
-        "mathematics",
-        "jee",
-        "jee-advanced"
-      ],
-      "description": "A JEE Advanced style mock across Physics, Chemistry and Mathematics, covering every LibrExam question type and marking mode, with full worked solutions.",
-      "url": "https://raw.githubusercontent.com/librexam/testRepo/main/tests/test1.json",
-      "repo": "librexam/testRepo",
-      "updated_at": "2026-10-26T11:34:57Z",
-      "stargazers_count": 2
-    },
-    {
-      "name": "Thermodynamics in Mechanical Engineering",
-      "filename": "t.json",
-      "author": "Debaditya Majumder",
-      "duration": 3600,
-      "tags": [],
-      "description": "A test of undergraduate level thermodynamics",
-      "url": "https://raw.githubusercontent.com/MajumderDebaditya/librebam/main/t.json",
-      "repo": "MajumderDebaditya/librebam",
-      "updated_at": "2025-06-25T13:00:23Z",
-      "stargazers_count": 1
-    }
-  ],
+  "tests": [],
   "problems": [
+    {
+      "repo": "librexam/testRepo",
+      "errors": [
+        "Couldn't load index.json: HTTP 503 for https://raw.githubusercontent.com/librexam/testRepo/main/index.json"
+      ]
+    },
     {
       "repo": "MajumderDebaditya/librebam",
       "test": "Thermodynamics in Mechanical Engineering",
-      "warnings": [
-        "To think like an undergrad / Thermodynamics / Q2: answer 4 is out of range, options are 0-3."
+      "errors": [
+        "HTTP 503 for https://raw.githubusercontent.com/MajumderDebaditya/librebam/main/t.json"
       ]
     }
   ]
